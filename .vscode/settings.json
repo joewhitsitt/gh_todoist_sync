@@ -1,0 +1,9 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "python.formatting.provider": "black",
+  "python.languageServer": "Pylance",
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}

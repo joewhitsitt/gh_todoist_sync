@@ -12,7 +12,7 @@ A docker python container for syncing github issues and prs to todoist.
 
 ### Configure
 
-Create a `config.json` file in the project root with your API credentials and repository mappings (Todoist likes the integer instead of the project label):
+Create a `config.json` file in the project data directory with your API credentials and repository mappings (Todoist likes the integer instead of the project label):
 
 ```json
 {
@@ -70,12 +70,13 @@ docker logs --tail 100 gh-sync
 
 ```
 .
-├── src/main.py                    # Sync logic
-├── entrypoint.sh                  # Loop + logging
-├── data/config.json               # Secrets + repo mapping (DO NOT COMMIT)
-├── data/item_task_mapping.json    # Sync state (auto-created)
-├── requirements.txt
 ├── Dockerfile
-├── .gitignore
-└── README.md
+├── entrypoint.sh
+├── readme.md
+├── requirements.txt
+├── data/
+│   └── config.json (ignored)
+│   └── item_task_mapping.json (ignored)
+└── src/
+    └── main.py
 ```

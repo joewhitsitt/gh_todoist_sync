@@ -19,7 +19,6 @@ venv/
 .DS_Store
 
 # IDEs
-.vscode/
 .idea/
 
 # Local config and secrets
