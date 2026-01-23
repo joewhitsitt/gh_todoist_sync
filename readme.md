@@ -1,3 +1,6 @@
+> [!WARNING]
+> Though this was functional when I last used it, I have switched over to using https://github.com/joewhitsitt/obsidian-github-assignments for personal use.
+
 # GitHub to Todoist Sync
 
 A docker python container for syncing github issues and prs to todoist.
